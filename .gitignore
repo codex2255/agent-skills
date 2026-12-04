@@ -1,0 +1,22 @@
+# Secrets and local env (never commit)
+.env
+.env.local
+.env.*.local
+**/.env
+!**/.env.example
+
+# Dependencies and build junk
+node_modules/
+__pycache__/
+*.pyc
+.Python
+dist/
+build/
+.DS_Store
+
+# Render / media scratch
+*.mp4
+*.wav
+*.mp3
+launch-video/assets/brand/
+launch-video/assets/out/

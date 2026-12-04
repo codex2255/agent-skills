@@ -1,0 +1,10 @@
+.card {
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.1);
+}
+.kicker { text-transform: uppercase; letter-spacing: 0.12em; }
+.orb { background: radial-gradient(circle, #ff5ca8, #6a5cff); filter: blur(80px); }
+.glass { backdrop-filter: blur(12px); }
+.brut { box-shadow: 4px 4px 0 #000; }
+.dots { background: #faf8f5; }
+@keyframes fadeUp { from { opacity: 0 } }
