@@ -28,14 +28,14 @@ Company-only skills stay in the private `BSLv1` repo under `skills/` (and on eac
 ### Claude Code
 
 ```bash
-git clone https://github.com/OWNER/agent-skills.git ~/src/agent-skills
+git clone https://github.com/codex2255/agent-skills.git ~/src/agent-skills
 mkdir -p ~/.claude/skills
 cp -R ~/src/agent-skills/avoid-ai-design-tells ~/.claude/skills/
 cp -R ~/src/agent-skills/hormozi-vsl ~/.claude/skills/
 cp -R ~/src/agent-skills/launch-video ~/.claude/skills/
 ```
 
-Replace `OWNER` with the GitHub owner once this repo is published. To refresh later, pull and copy again (or symlink the folders into `~/.claude/skills/`).
+To refresh later, pull and copy again (or symlink the folders into `~/.claude/skills/`).
 
 ### claude.ai and the Claude desktop app
 
